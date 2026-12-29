@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/seat-miferauto.html", "destination": "/caso-seat-miferauto.html", "permanent": true },
+    { "source": "/cupra-miferauto.html", "destination": "/caso-cupra-miferauto.html", "permanent": true },
+    { "source": "/skoda-motor-pacifico.html", "destination": "/caso-skoda-miferauto.html", "permanent": true }
+  ]
+}
